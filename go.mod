@@ -7,7 +7,7 @@ require (
 	github.com/brianvoe/gofakeit/v7 v7.18.11
 	github.com/btcsuite/btcutil v1.0.2
 	github.com/gin-contrib/cors v1.7.11
-	github.com/golang-jwt/jwt/v5 v5.3.1
+	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/gomarkdown/markdown v0.0.0-20260417124207-7d523f7318df
 	github.com/itchyny/gojq v0.12.20
 	github.com/pelletier/go-toml/v2 v2.4.3
