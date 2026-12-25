@@ -6,7 +6,7 @@ require (
 	github.com/boombuler/barcode v1.1.1
 	github.com/brianvoe/gofakeit/v7 v7.19.2
 	github.com/btcsuite/btcutil v1.0.2
-	github.com/gin-contrib/cors v1.7.11
+	github.com/gin-contrib/cors v1.7.12
 	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/gomarkdown/markdown v0.0.0-20260417124207-7d523f7318df
 	github.com/itchyny/gojq v0.12.20
